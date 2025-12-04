@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="txt_nome">Name</string>
+    <string name="txt_descricao">Description</string>
+    <string name="txt_horario">consumption time</string>
+    <string name="txt_btnAdicionar">To add</string>
+</resources>
